@@ -1,0 +1,229 @@
+{
+  "id": "a93",
+  "name": "StarLine A93",
+  "series": "A-серия",
+  "sections": [
+    {
+      "id": "arm",
+      "title": "Постановка/снятие с охраны",
+      "icon": "shield-check",
+      "commands": [
+        {
+          "id": "arm_on",
+          "title": "Постановка на охрану",
+          "steps": [
+            { "order": 1, "text": "Нажмите кнопку 1 длительно (до сигнала)", "buttonIcon": "1", "pressDuration": "long", "indication": "1 вспышка, 1 звуковой сигнал" }
+          ],
+          "notes": "При закрытых дверях",
+          "tags": ["arm", "охрана", "закрыть"]
+        },
+        {
+          "id": "arm_off",
+          "title": "Снятие с охраны",
+          "steps": [
+            { "order": 1, "text": "Нажмите кнопку 1 длительно", "buttonIcon": "1", "pressDuration": "long", "indication": "2 вспышки, 2 звуковых сигнала" }
+          ],
+          "notes": "Двигатель разблокируется",
+          "tags": ["disarm", "охрана", "открыть"]
+        },
+        {
+          "id": "arm_silent",
+          "title": "Бесшумная постановка",
+          "steps": [
+            { "order": 1, "text": "Нажмите кнопку 1 коротко, затем ещё раз коротко", "buttonIcon": "1", "pressDuration": "double", "indication": "1 вспышка без звука" }
+          ],
+          "tags": ["тихий", "бесшумный", "охрана"]
+        }
+      ]
+    },
+    {
+      "id": "autostart",
+      "title": "Автозапуск двигателя",
+      "icon": "play-circle",
+      "commands": [
+        {
+          "id": "remote_start",
+          "title": "Дистанционный запуск двигателя",
+          "steps": [
+            { "order": 1, "text": "Нажмите кнопку 3 длительно (до второго сигнала)", "buttonIcon": "3", "pressDuration": "long", "indication": "3 вспышки" },
+            { "order": 2, "text": "Нажмите кнопку 3 коротко", "buttonIcon": "3", "pressDuration": "short", "indication": "запуск двигателя" }
+          ],
+          "notes": "Проверьте, что рычаг КПП в нейтральном положении",
+          "tags": ["запуск", "двигатель", "автозапуск", "remote"]
+        },
+        {
+          "id": "timer_start",
+          "title": "Запуск по таймеру",
+          "steps": [
+            { "order": 1, "text": "Нажмите кнопку 3 дважды", "buttonIcon": "3", "pressDuration": "double", "indication": "3 вспышки" }
+          ],
+          "tags": ["таймер", "автозапуск", "по расписанию"]
+        },
+        {
+          "id": "remote_stop",
+          "title": "Остановка двигателя",
+          "steps": [
+            { "order": 1, "text": "Нажмите кнопку 3 длительно, затем кнопку 2 коротко", "buttonIcon": "3→2", "pressDuration": "long", "indication": "2 вспышки" }
+          ],
+          "tags": ["остановка", "двигатель", "стоп"]
+        }
+      ]
+    },
+    {
+      "id": "valet",
+      "title": "Сервисный режим (Valet)",
+      "icon": "settings",
+      "commands": [
+        {
+          "id": "valet_on",
+          "title": "Включение режима Valet",
+          "steps": [
+            { "order": 1, "text": "Снимите авто с охраны", "buttonIcon": "1" },
+            { "order": 2, "text": "Нажмите кнопку 3 длительно", "buttonIcon": "3", "pressDuration": "long" },
+            { "order": 3, "text": "Введите PIN-код сервиса", "indication": "LED мигает" }
+          ],
+          "tags": ["valet", "сервис", "мастер"]
+        },
+        {
+          "id": "valet_off",
+          "title": "Выключение режима Valet",
+          "steps": [
+            { "order": 1, "text": "Нажмите кнопку 3 длительно до сигнала", "buttonIcon": "3", "pressDuration": "long" }
+          ],
+          "tags": ["valet", "отключение", "сервис"]
+        }
+      ]
+    },
+    {
+      "id": "sensors",
+      "title": "Настройка датчиков",
+      "icon": "eye",
+      "commands": [
+        {
+          "id": "shock_sensor",
+          "title": "Настройка датчика удара",
+          "steps": [
+            { "order": 1, "text": "Снимите авто с охраны", "buttonIcon": "1" },
+            { "order": 2, "text": "Нажмите кнопку 3 шесть раз", "buttonIcon": "3", "pressDuration": "short" },
+            { "order": 3, "text": "Нажмите кнопку 1 для подтверждения", "buttonIcon": "1", "pressDuration": "short", "indication": "LED подтвердит" }
+          ],
+          "tags": ["удар", "датчик", "сенсор", "shock"]
+        },
+        {
+          "id": "tilt_sensor",
+          "title": "Настройка датчика наклона",
+          "steps": [
+            { "order": 1, "text": "Снимите авто с охраны", "buttonIcon": "1" },
+            { "order": 2, "text": "Нажмите кнопку 3 семь раз", "buttonIcon": "3", "pressDuration": "short" },
+            { "order": 3, "text": "Нажмите кнопку 1 для подтверждения", "buttonIcon": "1" }
+          ],
+          "tags": ["наклон", "датчик", "сенсор", "tilt"]
+        }
+      ]
+    },
+    {
+      "id": "program_remote",
+      "title": "Программирование брелока",
+      "icon": "key",
+      "commands": [
+        {
+          "id": "add_remote",
+          "title": "Привязка нового брелока",
+          "steps": [
+            { "order": 1, "text": "Включите зажигание", "buttonIcon": "ignition" },
+            { "order": 2, "text": "Нажмите сервисную кнопку 7 раз", "indication": "7 звуковых сигналов" },
+            { "order": 3, "text": "Нажмите кнопки 1 и 2 на брелоке одновременно", "buttonIcon": "1+2" },
+            { "order": 4, "text": "Дождитесь подтверждения", "indication": "1 звуковой сигнал системы" }
+          ],
+          "notes": "Не выключайте зажигание до завершения процедуры",
+          "tags": ["привязка", "брелок", "программирование", "remote"]
+        },
+        {
+          "id": "del_remote",
+          "title": "Удаление брелока из памяти",
+          "steps": [
+            { "order": 1, "text": "Выполните процедуру привязки", "buttonIcon": "ignition" },
+            { "order": 2, "text": "Не привязывая брелок, выключите зажигание" }
+          ],
+          "tags": ["удаление", "брелок"]
+        }
+      ]
+    },
+    {
+      "id": "pin",
+      "title": "Аварийное отключение (PIN-код)",
+      "icon": "lock",
+      "commands": [
+        {
+          "id": "emergency_off",
+          "title": "Снятие с охраны без брелока",
+          "steps": [
+            { "order": 1, "text": "Откройте дверь", "indication": "сирена срабатывает" },
+            { "order": 2, "text": "Включите зажигание", "buttonIcon": "ignition" },
+            { "order": 3, "text": "Нажмите сервисную кнопку 3 раза (если PIN=3)", "buttonIcon": "valet" },
+            { "order": 4, "text": "Выключите зажигание", "indication": "охрана снята" }
+          ],
+          "notes": "Число нажатий соответствует PIN-коду",
+          "tags": ["аварийное", "pin", "pin-код", "отключение"]
+        }
+      ]
+    },
+    {
+      "id": "indication",
+      "title": "Индикация",
+      "icon": "alert-triangle",
+      "commands": [
+        {
+          "id": "led_rapid",
+          "title": "LED быстро мигает",
+          "steps": [{ "order": 1, "text": "Охрана включена", "indication": "Быстрое мигание LED" }]
+        },
+        {
+          "id": "led_slow",
+          "title": "LED медленно мигает",
+          "steps": [{ "order": 1, "text": "Режим Valet", "indication": "Медленное мигание" }]
+        },
+        {
+          "id": "led_on",
+          "title": "LED горит постоянно",
+          "steps": [{ "order": 1, "text": "Система в режиме диагностики", "indication": "Постоянное свечение LED" }]
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "title": "Дополнительные функции",
+      "icon": "tool",
+      "commands": [
+        {
+          "id": "turbo",
+          "title": "Турботаймер",
+          "steps": [
+            { "order": 1, "text": "Выключите зажигание", "buttonIcon": "ignition" },
+            { "order": 2, "text": "Нажмите кнопку 2 на брелоке", "buttonIcon": "2", "pressDuration": "long" },
+            { "order": 3, "text": "Двигатель работает ещё 1-3 минуты", "indication": "Время зависит от настройки" }
+          ],
+          "notes": "Только для турбированных двигателей",
+          "tags": ["турботаймер", "турбо"]
+        },
+        {
+          "id": "anti_hijack",
+          "title": "Антиограбление",
+          "steps": [
+            { "order": 1, "text": "Нажмите кнопку 1 длительно", "buttonIcon": "1", "pressDuration": "long" }
+          ],
+          "notes": "Функция блокировки при ограблении",
+          "tags": ["антиограбление", "security"]
+        },
+        {
+          "id": "trunk",
+          "title": "Открытие багажника",
+          "steps": [
+            { "order": 1, "text": "Нажмите кнопку 2 дважды", "buttonIcon": "2", "pressDuration": "double", "indication": "2 вспышки" }
+          ],
+          "tags": ["багажник", "открытие"]
+        }
+      ]
+    }
+  ]
+}
